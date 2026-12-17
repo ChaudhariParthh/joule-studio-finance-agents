@@ -1,0 +1,6 @@
+.git
+.venv
+.env*
+private-sap-exports
+__pycache__
+*.zip

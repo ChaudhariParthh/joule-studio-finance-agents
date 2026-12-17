@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+.coverage
+.pytest_cache/
+private-sap-exports/
+*.zip
+.DS_Store

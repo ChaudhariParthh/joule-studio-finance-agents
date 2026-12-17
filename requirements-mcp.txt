@@ -1,0 +1,2 @@
+# Optional, only for the external MCP stdio adapter.
+mcp>=1.9,<2

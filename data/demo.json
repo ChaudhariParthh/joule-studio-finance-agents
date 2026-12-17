@@ -1,0 +1,17 @@
+{
+  "as_of": "2027-01-04T13:00:00+00:00",
+  "customers": [
+    {"id":"C101","name":"Northstar Components","terms":{"days":30,"description":"Net 30"},"invoices":[{"id":"INV-101","amount":12500,"issued":"2026-11-20","due":"2026-12-20","paid":null},{"id":"INV-102","amount":8200,"issued":"2026-10-01","due":"2026-10-31","paid":"2026-11-12"},{"id":"INV-103","amount":5000,"issued":"2026-12-20","due":"2027-01-19","paid":null}]},
+    {"id":"C102","name":"Meridian Tools","terms":{"days":45,"description":"Net 45"},"invoices":[{"id":"INV-201","amount":7300,"issued":"2026-10-01","due":"2026-11-15","paid":"2026-11-10"},{"id":"INV-202","amount":4200,"issued":"2026-12-15","due":"2027-01-29","paid":null}]},
+    {"id":"C103","name":"Harbor Industrial","terms":null,"invoices":[{"id":"INV-301","amount":3200,"issued":"2026-12-01","due":"2026-12-31","paid":null}]}
+  ],
+  "closing": [
+    {"id":"CL-101","name":"Ledger reconciliation","entity":"EU01","kind":"task","complete":false,"scheduled":"2027-01-04T12:00:00+00:00","deadline":"2027-01-04T16:00:00+00:00","blocks":["CL-103"]},
+    {"id":"DOC-201","name":"Intercompany posting","entity":"EU01","kind":"document","posting_error":true,"amount":152000,"currency":"EUR"},
+    {"id":"CL-102","name":"Accrual review","entity":"EU02","kind":"task","complete":false,"scheduled":"2027-01-04T16:00:00+00:00","deadline":"2027-01-04T16:00:00+00:00","blocks":[]},
+    {"id":"CL-103","name":"Reporting package","entity":"EU01","kind":"task","complete":false,"scheduled":"2027-01-04T12:30:00+00:00","deadline":"2027-01-05T12:00:00+00:00","blocks":["CL-105"]},
+    {"id":"DOC-202","name":"Inventory adjustment","entity":"EU02","kind":"document","posting_error":true,"amount":100000,"currency":"EUR"},
+    {"id":"CL-104","name":"Cash reconciliation","entity":"EU02","kind":"task","complete":true,"scheduled":"2027-01-04T11:00:00+00:00","deadline":"2027-01-04T16:00:00+00:00","blocks":[]},
+    {"id":"CL-105","name":"Management review","entity":"EU01","kind":"task","complete":false,"scheduled":"2027-01-04T17:00:00+00:00","deadline":"2027-01-05T12:00:00+00:00","blocks":[]}
+  ]
+}
